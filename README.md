@@ -10,6 +10,16 @@ préfixe `UGT`, et une version déjà installée se met à jour en conservant to
 **[Télécharger la dernière version](https://github.com/Matsashi/UniversalGamingTracker/releases/latest)** ·
 [Toutes les versions](https://github.com/Matsashi/UniversalGamingTracker/releases)
 
+## Aperçu
+
+![Accueil : dernière partie, statistiques personnelles, derniers succès, jeux presque à 100 %](docs/screenshots/accueil.jpg)
+
+| Bibliothèque | Fiche d'un jeu |
+|---|---|
+| ![Bibliothèque : favoris et tous les jeux en jaquettes, avec temps de jeu et progression des succès](docs/screenshots/bibliotheque.jpg) | ![Fiche d'un jeu : bannière, temps de jeu, succès débloqués et prochains succès à viser](docs/screenshots/fiche-jeu.jpg) |
+
+![Statistiques : records, succès par année, jeux les plus joués, temps par plateforme](docs/screenshots/statistiques.jpg)
+
 ## Fonctionnalités
 
 - **Suivi automatique des parties** : GGH repère le jeu lancé, ouvre une session, compte le temps de jeu et la
